@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Pictures Gallery</title>
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            font-family: Arial, sans-serif;
+            padding: 2rem;
+        }
+
+        .image-container {
+            max-width: 1800px;
+            margin: 2rem auto;
+            padding: 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 40px;
+            justify-items: center;
+        }
+
+        .image-container img {
+            width: 400px;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 20px;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease;
+        }
+
+        .image-container img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.3);
+        }
+
+        .btn {
+            display: block;
+            margin: 3rem auto;
+            padding: 20px 40px;
+            font-size: 1.4rem;
+            background: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .btn:hover {
+            background: #45a049;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .home-btn {
+            position: fixed;
+            bottom: 30px;
+            left: 30px;
+            padding: 15px 30px;
+            background: #fff;
+            color: #1e3c72;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            z-index: 1000;
+        }
+
+        .home-btn:hover {
+            background: #f0f0f0;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        @media (max-width: 1200px) {
+            .image-container {
+                grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            }
+            .image-container img {
+                width: 350px;
+                height: 350px;
+            }
+        }
+
+        .header
+        {
+            text-align: center;
+            color: #fff;
+            font-size: 50px;
+        }
+
+        .hdiv
+        {
+            margin: 60px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="hdiv">
+        <h1 class="header">Random Image Generator</h1>
+    </div>
+    <div class="image-container">
+        <img src="https://picsum.photos/400?random=1" alt="Random Image 1">
+        <img src="https://picsum.photos/400?random=2" alt="Random Image 2">
+        <img src="https://picsum.photos/400?random=3" alt="Random Image 3">
+        <img src="https://picsum.photos/400?random=4" alt="Random Image 4">
+        <img src="https://picsum.photos/400?random=5" alt="Random Image 5">
+        <img src="https://picsum.photos/400?random=6" alt="Random Image 6">
+        <img src="https://picsum.photos/400?random=7" alt="Random Image 7">
+        <img src="https://picsum.photos/400?random=8" alt="Random Image 8">
+    </div>
+    <button class="btn">Load More Pictures</button>
+    <a href="index.html" class="home-btn">Back to Home</a>
+
+    <script>
+        const gallery = document.querySelector('.image-container');
+        const loadButton = document.querySelector('.btn');
+
+        loadButton.addEventListener('click', addMoreImages);
+
+        function addMoreImages() {
+            for (let i = 0; i < 8; i++) {
+                const img = document.createElement('img');
+                
+                const randomId = Math.floor(Math.random() * 1000);
+                img.src = `https://picsum.photos/400?random=${randomId}`;
+                img.alt = `Random Image ${randomId}`;
+                
+                gallery.appendChild(img);
+            }
+        }
+    </script>
+</body>
+</html> 

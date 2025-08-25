@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+    <link href="style.css" rel="stylesheet" />
+    <title>Click of Chaos</title>
+  </head>
+  <body>
+    <div class="dark-mode-toggle">
+      <input type="checkbox" class="input" id="dark-mode-toggle" />
+      <label for="dark-mode-toggle" class="label">
+        <div class="circle"></div>
+      </label>
+    </div>
+    <div class="headerDiv">
+      <h1>Click of Chaos</h1>
+      <p class="text-center">
+        Welcome to <strong>Ahmad</strong>'s click of Chaos. Here you will have
+        the option to choose from a few different <i>random generators</i>.
+        Below, you will find the boxes with their attributes.
+      </p>
+
+      <ul class="text-center generator-list">
+        <li>
+          <strong>Random Quote Generator:</strong> Generates random quotes from
+          an American hip hop artist called <strong>Kanye West</strong> who at
+          times, can say very random things.
+        </li>
+        <li>
+          <strong>Random Color Generator:</strong> Generates colors with their
+          <i>Hex code</i>, so that you can use them in
+          <strong>your website</strong>.
+        </li>
+        <li>
+          <strong>Random Emoji Generator:</strong> Generates random emoji's out
+          of a pool of <strong>1500</strong> different emojis. The page also has
+          the unique code name for that emoji and the name of that emoji.
+        </li>
+        <li>
+          <strong>Random Password Generator:</strong> Another cool page with
+          <strong>14 characters</strong>, numbers, letters
+          <i>(both uppercase and lowercase)</i> of randomly generated password.
+        </li>
+        <li>
+          <strong>Random Photos Generator:</strong> Generates from
+          <strong>400</strong> photos for you to choose from.
+        </li>
+      </ul>
+
+      <p class="text-center">
+        Every page has a <strong>back to home button</strong> that will direct
+        you to this homepage. If you have any questions, comments, advices,
+        criticism of any kind, <i>please leave a comment with your name</i> at
+        the bottom of this page. The button in the top right of this page will
+        allow for <strong>dark mode</strong> to be on. Since every page serves a
+        different purpose, their layout and structures are nothing alike.
+      </p>
+      <p class="text-center" style="margin: 80px">
+        <strong>Have Fun Venturing through the website!!!</strong> -
+        <i>Ahmad</i>
+      </p>
+      <h2>Care to play?</h2>
+    </div>
+
+    <div class="container">
+      <div class="generators-grid">
+        <div class="generator-box quote-generator">
+          <a href="quote.html" style="color: white"
+            ><button>Random Quote Generator</button></a
+          >
+        </div>
+        <div class="generator-box color-generator">
+          <a href="color.html" style="color: white"
+            ><button>Random Color Generator</button></a
+          >
+        </div>
+        <div class="generator-box emoji-generator">
+          <a href="emoji.html" style="color: white"
+            ><button>Random Emoji Generator</button></a
+          >
+        </div>
+        <div class="generator-box password-generator">
+          <a href="password.html" style="color: white"
+            ><button>Random Password Generator</button></a
+          >
+        </div>
+        <div class="generator-box photos-generator">
+          <a href="photos.html" style="color: white"
+            ><button>Random Photos Generator</button></a
+          >
+        </div>
+      </div>
+
+      <div class="mb-3">
+        <label for="exampleFormControlInput1" class="form-label"
+          >Full Name</label
+        >
+        <input
+          type="text"
+          class="form-control"
+          id="exampleFormControlInput1"
+          placeholder="Ex. Oliver James"
+        />
+      </div>
+      <div class="mb-3">
+        <label for="exampleFormControlTextarea1" class="form-label"
+          >Comments</label
+        >
+        <textarea
+          class="form-control"
+          id="exampleFormControlTextarea1"
+          rows="5"
+          placeholder="Ex. Maybe add a random generator for names"
+        ></textarea>
+      </div>
+
+      <div><button id="button">Submit</button></div>
+
+      <table class="table table-striped" id="table">
+        <thead>
+          <tr>
+            <th scope="col">#</th>
+            <th scope="col">Names</th>
+            <th scope="col">Comments</th>
+          </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+    </div>
+
+    <h4 style="text-align: center; color: white; padding-top: 20px">
+      Created using HTML | CSS | Bootstrap | JavaScript
+    </h4>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+      crossorigin="anonymous"
+    ></script>
+    <script src="index.js"></script>
+  </body>
+</html>
